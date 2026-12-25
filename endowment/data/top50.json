@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-25",
   "universe": "U.S. News & World Report 2027 Best National Universities (released Sept 22, 2026), top 50 including ties at the boundary rank (No. 49), n=51. Public and private.",
   "fiscalYear": "FY26 = fiscal year ending on or about June 30, 2026; exceptions in fyEnd (MM-DD).",
   "units": {
@@ -21,7 +21,7 @@
       "fy26M": 29200,
       "returnBasis": "reported",
       "notes": "FY25: MIT News (Oct 2025), $27.4B. FY26: MIT News 'MIT releases financials and endowment figures for 2026' (Oct 2, 2026): pooled investments returned 10.3%; 10-yr annualized 11.7%; endowment funds $29.2B excluding pledges. 5-yr not stated.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 2,
@@ -30,14 +30,14 @@
       "control": "private",
       "fyEnd": "06-30",
       "fy26Return": 23.7,
-      "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return5yr": 6.7,
+      "fy26Return10yr": 11.3,
       "spacexPts": null,
       "fy25M": 36400,
       "fy26M": 42300,
       "returnBasis": "reported",
-      "notes": "FY25: Princeton Alumni Weekly (Oct 2025), 11% FY25 return, $36.4B. FY26: AI-CIO (Oct 20, 2026), 23.7% return, endowment $42.3B (press figure, from $36.4B). 5-yr/10-yr not recorded: AI-CIO cites 6.7%/11% without labeling them annualized and another outlet cites 11.3% for ten years, so left null pending primary source. No SpaceX attribution quantified. Rechecked 2026-11-20: still only the unlabeled AI-CIO 6.7%/11% figures; left null.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: Princeton Alumni Weekly (Oct 2025), 11% FY25 return, $36.4B. FY26: AI-CIO (Oct 20, 2026), 23.7% return, endowment $42.3B (press figure, from $36.4B). 5-yr/10-yr not recorded: AI-CIO cites 6.7%/11% without labeling them annualized and another outlet cites 11.3% for ten years, so left null pending primary source. No SpaceX attribution quantified. Rechecked 2026-11-20: still only the unlabeled AI-CIO 6.7%/11% figures; left null. Update 2026-12-25: Daily Princetonian (Oct 2026), university spokesperson: annualized 5-yr 6.7%, 10-yr 11.3%. Supersedes the earlier 'left null' note.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 3,
@@ -53,7 +53,7 @@
       "fy26M": 68000,
       "returnBasis": "reported",
       "notes": "FY26: Harvard Magazine and AI-CIO (Oct 15, 2026) citing Harvard Management Company, 27.1% net of investment expenses, ~$68B at June 30, 2026 (from $56.9B). 5- and 10-yr not stated. No source attributes a specific share of the return to SpaceX, so spacexPts left null. FY25: Harvard Magazine (Oct 2025), 11.9%, $56.9B. Update 2026-12-18: 10-yr annualized 11.1% per Institutional Investor ('Harvard, 11.1 percent' in 10-year annualized ranking). 5-yr not stated.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 4,
@@ -63,13 +63,13 @@
       "fyEnd": "06-30",
       "fy26Return": 26.3,
       "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return10yr": 11.7,
       "spacexPts": null,
       "fy25M": 44100,
-      "fy26M": null,
+      "fy26M": 54500,
       "returnBasis": "reported",
-      "notes": "FY25: Yale News (Oct 2025), 11.1% FY25 return, $44.1B. FY26 not yet released. FY26 (added 2026-10-30): 26.3% 1-yr per AI-CIO 'Yale Endowment Delivers 26.3% Investment Return for FY 2026' (ai-cio.com/?p=107306), citing Yale. AI-CIO gives conflicting asset totals ($54.5B headline vs $45.5B body), so fy26M left null. No 5/10-yr stated.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: Yale News (Oct 2025), 11.1% FY25 return, $44.1B. FY26 not yet released. FY26 (added 2026-10-30): 26.3% 1-yr per AI-CIO 'Yale Endowment Delivers 26.3% Investment Return for FY 2026' (ai-cio.com/?p=107306), citing Yale. AI-CIO gives conflicting asset totals ($54.5B headline vs $45.5B body), so fy26M left null. No 5/10-yr stated. Update 2026-12-25: Yale News (news.yale.edu/2026/10/27/yale-reports-investment-return-fiscal-2026): 11.7% per annum over ten years to June 30, 2026; endowment $54.5B.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 5,
@@ -85,7 +85,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25 (FYE 9/30/25): Caltech Endowment Report, 9.9% return, $4.5B. Caltech FYE = Sept 30, not June 30; true FY26 just closed 9/30/26, not yet reported.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 5,
@@ -101,7 +101,7 @@
       "fy26M": 61500,
       "returnBasis": "reported",
       "notes": "FY26: Stanford Report (Sept 2026), 31.7% return, Merged Pool $61.5B as of 8/31/26 (Stanford FYE = Aug 31, not June 30). FY25 return 14.3%. FY26 5-yr annualized 10.3%, 10-yr annualized 12.5% (Stanford Report, Sept 2026).",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 7,
@@ -117,7 +117,7 @@
       "fy26M": 31100,
       "returnBasis": "reported",
       "notes": "FY26: Daily Pennsylvanian (Sept 24, 2026), 27.4% return, $24.8B→$31.1B, largest single-year gain on record. 5-yr 9.2% annualized: Higher Ed Dive (FY26 endowment gains roundup), \"an annualized increase of 9.2% over the past five years\" (checked 2026-11-20). Update 2026-12-18: 10-yr annualized 12.0% per Institutional Investor ('Penn, 12.0 percent' in 10-year annualized ranking).",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 8,
@@ -127,13 +127,13 @@
       "fyEnd": "06-30",
       "fy26Return": 19.3,
       "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return10yr": 11.3,
       "spacexPts": null,
       "fy25M": 12300,
       "fy26M": 14300,
       "returnBasis": "reported",
-      "notes": "FY25: P&I, 9% FY25 return, $12.3B (NACUBO-style).  FY26 (added 2026-12-04): 19.3% Long Term Pool return, ~$14.3B per Universal Asset Owners (universalassetowners.com/duke-endowment-2026/) citing The Chronicle (Nov 9, 2026) and Duke financial reports 2025-26; also listed in Old Well Labs early-look newsletter. Duke's own release not located. A 10-yr 11.3% appears only in the aggregator summary, not verified, so not recorded. Rechecked 2026-12-18: 10-yr 11.3% still only on aggregator (universalassetowners.com); not recorded.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: P&I, 9% FY25 return, $12.3B (NACUBO-style).  FY26 (added 2026-12-04): 19.3% Long Term Pool return, ~$14.3B per Universal Asset Owners (universalassetowners.com/duke-endowment-2026/) citing The Chronicle (Nov 9, 2026) and Duke financial reports 2025-26; also listed in Old Well Labs early-look newsletter. Duke's own release not located. A 10-yr 11.3% appears only in the aggregator summary, not verified, so not recorded. Rechecked 2026-12-18: 10-yr 11.3% still only on aggregator (universalassetowners.com); not recorded. Update 2026-12-25: Duke Financial Statements 2025/2026 (resources.finance.duke.edu), LTP ten-year annualized return chart: 11.3% for 2026. Primary source confirms the earlier aggregator figure.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 9,
@@ -146,10 +146,10 @@
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 13700,
-      "fy26M": null,
+      "fy26M": 19092,
       "returnBasis": null,
-      "notes": "FY25: Forbes/NACUBO-style compilation, $13.7B. No official return % disclosed by JHU. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: Forbes/NACUBO-style compilation, $13.7B. No official return % disclosed by JHU. FY26 not yet released. Update 2026-12-25: JHU FY26 financial report: endowment net assets $19,091.5M at June 30, 2026. No return % stated.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 9,
@@ -165,7 +165,7 @@
       "fy26M": null,
       "returnBasis": "reported",
       "notes": "FY25: Northwestern financial update (Jan 2026), 11.3% return (12mo to 6/30/25), $15.3B as of 8/31/25. FY26 not yet released. Update 2026-12-18: Northwestern 2026 Financial Report (northwestern.edu/financial-operations/annual-financial-reports/2026-financial-report.pdf): 'investment return through June 30, 2026, was 19.3 percent'. Return period ends 6/30 although fyEnd is 08-31; net/gross basis and endowment-specific scope not stated; fy26M not reported (net assets $18.3B is not endowment).",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 9,
@@ -181,7 +181,7 @@
       "fy26M": 11900,
       "returnBasis": "reported",
       "notes": "FY25: P&I/CIO (Oct 2025), 10.2% FY25 return, $10.9B. FY26 not yet released. Update 2026-12-18: UChicago News (Nov 24, 2026) 'UChicago endowment ended FY26 at $11.9 billion as of June 30 with a 12.9% overall return on investments'. No 5-/10-yr stated (only 15- and 20-yr).",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 12,
@@ -197,7 +197,7 @@
       "fy26M": 17900,
       "returnBasis": "reported",
       "notes": "FY25: Columbia IMC, 12.4% return, $15.9B. FY26: Chief Investment Officer (ai-cio.com, Nov 5, 2026) reporting Columbia IMC announcement: 18.3% 1-yr, 7.5% 5-yr, 9.9% 10-yr annualized; assets $17.9B at end of June (press figure; Columbia's own statement at finance.columbia.edu not retrievable).",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 12,
@@ -213,7 +213,7 @@
       "fy26M": 10000,
       "returnBasis": "reported",
       "notes": "FY25: AI-CIO, 10.8% return, $9.0B. FY26 not yet released. FY26 (added 2026-10-30): 17.5% 1-yr and ~$10B at June 30 per AI-CIO 'Dartmouth Endowment Returns 17.5% in Fiscal 2026' (ai-cio.com/?p=107251); rounded press figure, Dartmouth's own release not found. A 10-yr 11.7% was mentioned only in a search summary, not verified, so not recorded. Update 2026-12-11: 5-yr 6.8% and 10-yr 11.7% (3-yr 12.1%) explicitly stated in AI-CIO 'Dartmouth Endowment Returns 17.5% in Fiscal 2026' (Oct 22, 2026), as relayed by universalassetowners.com/dartmouth-endowment-2026/ and a search summary of the AI-CIO piece; Dartmouth's own page not yet updated for FY26.",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 14,
@@ -222,14 +222,14 @@
       "control": "private",
       "fyEnd": "06-30",
       "fy26Return": 15.8,
-      "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return5yr": 6.4,
+      "fy26Return10yr": 10.8,
       "spacexPts": null,
       "fy25M": 3484,
       "fy26M": 4040,
       "returnBasis": "reported",
-      "notes": "FY25: CMU Annual Report, 10.9% return, $3.484B. FY26 not yet released. Update 2026-12-18: CMU FY26 Annual Report CIO page (cmu.edu/annual-report-2026/cio): 'net investment return for FY26 was 15.8%'; endowment $4,040.4M at 6/30/26. Page also says 'three-, five-, and 10-year returns were 11.0%, 6.4%, and 10.8%' but does not say annualized, so 5-/10-yr not recorded.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: CMU Annual Report, 10.9% return, $3.484B. FY26 not yet released. Update 2026-12-18: CMU FY26 Annual Report CIO page (cmu.edu/annual-report-2026/cio): 'net investment return for FY26 was 15.8%'; endowment $4,040.4M at 6/30/26. Page also says 'three-, five-, and 10-year returns were 11.0%, 6.4%, and 10.8%' but does not say annualized, so 5-/10-yr not recorded. Update 2026-12-25: CMU FY26 Annual Report CIO page gives 5-yr 6.4%, 10-yr 10.8%; Universal Asset Owners, citing that report, states them as annual rates. Supersedes the earlier 'not recorded' note.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 14,
@@ -245,7 +245,7 @@
       "fy26M": 13600,
       "returnBasis": "reported",
       "notes": "FY25: Cornell Statements (Oct 2025), 12.3% return, $11.8B. FY26 1-yr 16.9%, endowment $13.6B at 6/30/2026 (up from $11.8B), per ai-cio.com \"Cornell Endowment Returns 16.9% in Fiscal 2026\" (2026-11-03), press report of Cornell announcement. 5-/10-yr not stated.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 16,
@@ -261,7 +261,7 @@
       "fy26M": 9500,
       "returnBasis": "reported",
       "notes": "FY25: Brown Univ. (Oct 2025), 11.9% return, $8.0B. FY26 not yet released. FY26: Brown Univ. news (Oct 9, 2026): 19.6% 1-yr, 7.8% 5-yr, 13.6% 10-yr annualized; endowment rose from $8B to $9.5B (rounded, per release).",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 16,
@@ -269,15 +269,15 @@
       "short": "Rice",
       "control": "private",
       "fyEnd": "06-30",
-      "fy26Return": null,
+      "fy26Return": 16.9,
       "fy26Return5yr": null,
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 8500,
-      "fy26M": null,
+      "fy26M": 9300,
       "returnBasis": null,
-      "notes": "FY25: Rice Mgmt Co. report, 11.4% return, $8.5B total endowment ($7.9B investment pool). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: Rice Mgmt Co. report, 11.4% return, $8.5B total endowment ($7.9B investment pool). FY26 not yet released. Update 2026-12-25: S&P Global Ratings research update on Rice (article id 3673908): FY26 endowment return 16.9%, ~$9.3B. Read via search excerpt (page blocks direct access); no Rice Management Company release located.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 16,
@@ -293,7 +293,7 @@
       "fy26M": 12700,
       "returnBasis": "reported",
       "notes": "FY25: Vanderbilt Hustler (Dec 2025), 9.9% return, $10.9B.  FY26 (added 2026-12-04): 21.1% net (21.4% gross) return, $12.7B per Universal Asset Owners (universalassetowners.com/vanderbilt-endowment-2026/) citing The Vanderbilt Hustler; also in Old Well Labs newsletter citing Vanderbilt FY2026 financial report. Vanderbilt's own report not located directly. Update 2026-12-11: 10-yr annualized 11.1% stated on universalassetowners.com/vanderbilt-endowment-2026/ (citing Vanderbilt FY2026 financial report/Hustler). No 5-yr figure stated; none recorded.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 16,
@@ -309,7 +309,7 @@
       "fy26M": null,
       "returnBasis": "reported",
       "notes": "FY26: Bloomberg (Sept 25, 2026), 37.3% return driven by legacy SpaceX stake. FY26 dollar value not yet disclosed; FY25 value ($13.4B) is estimated.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 20,
@@ -325,7 +325,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UC Berkeley Foundation FY25: P&I, 10.0% return, $3.39B (campus foundation, not UC system-wide pool). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 20,
@@ -341,7 +341,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UCLA Foundation FY25: P&I, 11.6% return, $4.77B (campus foundation, not UC system-wide pool). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 20,
@@ -357,7 +357,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25: Notre Dame Annual Report, 13.6% return, $25.4B. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 23,
@@ -373,7 +373,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25 (FYE 8/31/25): Emory audit report, $8.93B. No official % return disclosed by Emory. FY26 (FYE 8/31/26) closed but not yet reported.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 23,
@@ -385,11 +385,11 @@
       "fy26Return5yr": null,
       "fy26Return10yr": null,
       "spacexPts": null,
-      "fy25M": null,
-      "fy26M": null,
+      "fy25M": 3951,
+      "fy26M": 4845,
       "returnBasis": null,
-      "notes": "No reliable primary-source FY25 dollar figure or return % located (~$4B cited generally in 2025 CIO-hire coverage).",
-      "lastChecked": "2026-12-18"
+      "notes": "No reliable primary-source FY25 dollar figure or return % located (~$4B cited generally in 2025 CIO-hire coverage). Update 2026-12-25: Georgetown FY26 audited statements: endowment $4,844.7M (FY25 $3,951.4M). No total return % stated.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 25,
@@ -405,7 +405,7 @@
       "fy26M": 25000,
       "returnBasis": "reported",
       "notes": "FY25: The University Record (Oct 2025), 15.5% return, $21.2B.  FY26 (added 2026-12-04): 20.7% long-term portfolio return, ~$25B at June 30, 2026 per Universal Asset Owners (universalassetowners.com/michigan-endowment-2026/) citing The University Record 'U-M's long-term investment portfolio returns 20.7% in FY '26' (Oct 19, 2026). Primary article not directly retrievable (403).",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 26,
@@ -414,14 +414,14 @@
       "control": "public",
       "fyEnd": "06-30",
       "fy26Return": 27,
-      "fy26Return5yr": null,
+      "fy26Return5yr": 8.3,
       "fy26Return10yr": 12,
       "spacexPts": null,
       "fy25M": 15500,
       "fy26M": 18800,
       "returnBasis": "reported",
-      "notes": "FY26: Cavalier Daily (Sept 19, 2026), UVIMCO 27% return vs. 9.8% benchmark, $15.5B→$18.8B. 10-yr annualized approximately 12% ('approximately 12 percent annually' over the past 10 years), per UVIMCO CEO/CIO Robert Durden at the Sept 2026 Finance Committee meeting (Cavalier Daily); stated as an approximate figure, not to a decimal. No FY26 5-yr figure reported yet.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY26: Cavalier Daily (Sept 19, 2026), UVIMCO 27% return vs. 9.8% benchmark, $15.5B→$18.8B. 10-yr annualized approximately 12% ('approximately 12 percent annually' over the past 10 years), per UVIMCO CEO/CIO Robert Durden at the Sept 2026 Finance Committee meeting (Cavalier Daily); stated as an approximate figure, not to a decimal. No FY26 5-yr figure reported yet. Update 2026-12-25: UVIMCO Annual Report 2026 Highlights (uvimco.org), Table 1: Long Term Pool 5-yr annualized 8.3% (10-yr 12.0% confirmed).",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 27,
@@ -437,7 +437,7 @@
       "fy26M": 17000,
       "returnBasis": "reported",
       "notes": "FY26: Bloomberg (Sept 19, 2026), 37.8% return, UNC Investment Fund $12.5B→$17.0B, driven by legacy SpaceX stake (about half of FY26 growth, per UNC Management Company president Stefan Strein). (UNC-CH Foundation portion: $6.04B→$8.16B.) 5-yr annualized 12.5%, 10-yr annualized 13.5% (Bloomberg/WRAL/Investing.com/Hoodline, Sept 19-22, 2026).",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 27,
@@ -453,7 +453,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25: USC Endowment Report, 14.0% return, $9.03B. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 29,
@@ -469,7 +469,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "Georgia Tech Foundation FY25: P&I, 11.1% return, ~$3B. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 29,
@@ -477,15 +477,15 @@
       "short": "UC San Diego",
       "control": "public",
       "fyEnd": "06-30",
-      "fy26Return": null,
-      "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return": 21.9,
+      "fy26Return5yr": 10.2,
+      "fy26Return10yr": 11.7,
       "spacexPts": null,
       "fy25M": 1770,
-      "fy26M": null,
+      "fy26M": 2162,
       "returnBasis": null,
-      "notes": "UC San Diego Foundation FY25 audited financials, 13.0% return, ~$1.75-1.79B. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "UC San Diego Foundation FY25 audited financials, 13.0% return, ~$1.75-1.79B. FY26 not yet released. Update 2026-12-25: UC San Diego Foundation Endowment Investment Pool executive summary, June 30, 2026 (ucsdfoundation.ucsd.edu/_files/endowment/june-2026-end.pdf), net of fees: 1-yr 21.9%, 5-yr 10.2%, 10-yr 11.7%; pool $2,161.8M (campus foundation, not UC system-wide).",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 31,
@@ -501,7 +501,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25 return ~12% (Boston Globe); standalone audited FY25 dollar value not confirmed. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 31,
@@ -514,10 +514,10 @@
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 6000,
-      "fy26M": null,
+      "fy26M": 8200,
       "returnBasis": null,
-      "notes": "FY25 value ~$6B per third-party AUM tracker (unconfirmed vs. primary source). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25 value ~$6B per third-party AUM tracker (unconfirmed vs. primary source). FY26 not yet released. Update 2026-12-25: NYU Endowment Fact Sheet Aug 31, 2026 (via search excerpt): combined endowment $8.2B. No 1-yr return located.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 31,
@@ -533,7 +533,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25: P&I, 10% return; dollar value ~$3B AUM unconfirmed vs. primary source. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -546,10 +546,10 @@
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 4046,
-      "fy26M": null,
+      "fy26M": 4698,
       "returnBasis": null,
-      "notes": "FY25: BU Consolidated Financial Report, 14.8% return (P&I), $4.046B (audited). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25: BU Consolidated Financial Report, 14.8% return (P&I), $4.046B (audited). FY26 not yet released. Update 2026-12-25: BU FY26 audited financial report: total endowment assets $4,697.8M at June 30, 2026. No return % stated.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -565,7 +565,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UC system pool ~$1.8B at 6/30/25; UC GEP-wide FY25 return 12.2%. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -581,7 +581,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UC system pool ~$650M at 6/30/25 (GEP FY25 +12.2%); separate UC Irvine Foundation ~$1B, 11.2% FY25 return. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -597,7 +597,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UF Foundation/UFICO FY25 return 12.1% (P&I); FY25 dollar value not confirmed from primary source. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -605,15 +605,15 @@
       "short": "Illinois",
       "control": "public",
       "fyEnd": "06-30",
-      "fy26Return": null,
+      "fy26Return": 9.6,
       "fy26Return5yr": null,
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 3060,
-      "fy26M": null,
+      "fy26M": 3320,
       "returnBasis": null,
-      "notes": "University of Illinois Foundation FY25: $3.06B, 3.3% return (notably below benchmark). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "University of Illinois Foundation FY25: $3.06B, 3.3% return (notably below benchmark). FY26 not yet released. Update 2026-12-25: UIF news release (uif.uillinois.edu/news/238): active endowment returned 9.6% for FY26, $3.32B. Foundation endowment, not the system investment pool (14.6%).",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -621,15 +621,15 @@
       "short": "UT Austin",
       "control": "public",
       "fyEnd": "08-31",
-      "fy26Return": null,
-      "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return": 14.77,
+      "fy26Return5yr": 6.45,
+      "fy26Return10yr": 9.79,
       "spacexPts": null,
       "fy25M": null,
       "fy26M": null,
       "returnBasis": null,
-      "notes": "UTIMCO (PUF/GEF, FYE Aug 31) FY25 return 10% (P&I); dollar value not confirmed. FY26 (FYE 8/31/26) not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "UTIMCO (PUF/GEF, FYE Aug 31) FY25 return 10% (P&I); dollar value not confirmed. FY26 (FYE 8/31/26) not yet released. Update 2026-12-25: UTIMCO Performance Summary Aug 31, 2026 (utimco.org), General Endowment Fund net: 1-yr 14.77%, 5-yr 6.45%, 10-yr 9.79% (periods over one year annualized). Permanent University Fund: 14.87% / 6.52% / 9.72%. UT Austin-only endowment value not stated.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -645,7 +645,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "WFAA FY25 return cited as exceeding 16%; ~$4.9B in endowed funds (dollar figure unconfirmed vs. primary source). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 34,
@@ -653,15 +653,15 @@
       "short": "Wake Forest",
       "control": "private",
       "fyEnd": "06-30",
-      "fy26Return": null,
+      "fy26Return": 22.4,
       "fy26Return5yr": null,
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 2150,
-      "fy26M": null,
+      "fy26M": 2580,
       "returnBasis": null,
-      "notes": "New to top 50 in 2027 US News edition. FY25 (FYE 6/30/25): Wake Forest Consolidated Financial Statements, $2.150B combined (Reynolda Campus $1,235.8M + WFUHS $913.9M). No officially stated FY25/FY26 return % disclosed (statements report investment gains in dollar terms only). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "New to top 50 in 2027 US News edition. FY25 (FYE 6/30/25): Wake Forest Consolidated Financial Statements, $2.150B combined (Reynolda Campus $1,235.8M + WFUHS $913.9M). No officially stated FY25/FY26 return % disclosed (statements report investment gains in dollar terms only). FY26 not yet released. Update 2026-12-25: 22.4% and $2.58B per Energy News Beat citing Bloomberg (second-hand; Bloomberg article and university release not located). Verify when a primary source appears.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 42,
@@ -677,7 +677,7 @@
       "fy26M": null,
       "returnBasis": "management estimate",
       "notes": "FY25: Northeastern FY2025 Consolidated Financial Statements (audited), $2,110.2M (up from $1,906.2M in FY24, incl. $33.7M from Marymount Manhattan acquisition). FY26 return of 16% per management estimate; FY26 dollar value not yet published.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 42,
@@ -693,7 +693,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "New to top 50 in 2027 US News edition. FY25 (FYE 5/31/25, Villanova's fiscal year runs June-May): Villanova Financial Statements, $1.415B (up from $1.313B in FY24). No officially stated return % disclosed. FY26 (ending 5/31/26) not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 44,
@@ -701,15 +701,15 @@
       "short": "Case Western",
       "control": "private",
       "fyEnd": "06-30",
-      "fy26Return": null,
+      "fy26Return": 9.76,
       "fy26Return5yr": null,
       "fy26Return10yr": null,
       "spacexPts": null,
       "fy25M": 2500,
-      "fy26M": null,
+      "fy26M": 2700,
       "returnBasis": null,
-      "notes": "New to top 50 in 2027 US News edition. FY25 (FYE 6/30/25): CWRU Endowment Report / Pensions & Investments, ~$2.5B, 8.53% FY25 return (vs 9.58% policy benchmark) — this is the FY25 return, not FY26. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "New to top 50 in 2027 US News edition. FY25 (FYE 6/30/25): CWRU Endowment Report / Pensions & Investments, ~$2.5B, 8.53% FY25 return (vs 9.58% policy benchmark) — this is the FY25 return, not FY26. FY26 not yet released. Update 2026-12-25: Universal Asset Owners (universalassetowners.com/case-western-endowment-2026/) quoting CWRU FY26 Financial Report: investment pool return approximately 9.76%; combined endowment ~$2.7B. University report itself not located.",
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 44,
@@ -725,7 +725,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25: P&I, 10.4% return, ~$2.00B (NACUBO-style, unconfirmed vs. primary source). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 44,
@@ -741,7 +741,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "Rutgers Finance & Admin, ~$2.058B (latest published, may be FY24). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 44,
@@ -757,7 +757,7 @@
       "fy26M": 9700,
       "returnBasis": "reported",
       "notes": "FY25: NACUBO-TIAA study / P&I, 11.8% return, $8.62B (not independently confirmed vs. OSU's own statements). FY26 not yet released. FY26: OSU Business & Finance investments page (busfin.osu.edu/investments), Long-Term Investment Pool 16.03% (benchmark 17.08%, preliminary), 5-yr 9.17%; pool $9.7B at 6/30/26 (LTIP, not full endowment). 10-yr not stated.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 44,
@@ -773,7 +773,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UC system pool only, ~$285.4M at 6/30/25 (GEP FY25 +12.2%); UCSB Foundation assets not confirmed separately. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 49,
@@ -789,7 +789,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "UMCP Foundation FY25 Endowment Report: $1.24B, +8.2% return (below 10.9% benchmark). FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 49,
@@ -805,7 +805,7 @@
       "fy26M": null,
       "returnBasis": null,
       "notes": "FY25 Endowment Report (unaudited): $3.8B, 12.0% net return. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-25"
     },
     {
       "usNewsRank": 49,
@@ -813,15 +813,15 @@
       "short": "Washington",
       "control": "public",
       "fyEnd": "06-30",
-      "fy26Return": null,
-      "fy26Return5yr": null,
-      "fy26Return10yr": null,
+      "fy26Return": 17.1,
+      "fy26Return5yr": 8.0,
+      "fy26Return10yr": 10.2,
       "spacexPts": null,
-      "fy25M": null,
-      "fy26M": null,
+      "fy25M": 5963,
+      "fy26M": 6707,
       "returnBasis": null,
-      "notes": "FY25 return 12.4% (P&I); dollar figure not independently confirmed. FY26 not yet released.",
-      "lastChecked": "2026-12-18"
+      "notes": "FY25 return 12.4% (P&I); dollar figure not independently confirmed. FY26 not yet released. Update 2026-12-25: UW 2026 Consolidated Endowment Fund report (depts.washington.edu/cef-report/report/cef-2026/): CEF 1-yr 17.1%, 5-yr 8.0%, 10-yr 10.2%; $5,963M to $6,707M (CEF market value).",
+      "lastChecked": "2026-12-25"
     }
   ]
 }

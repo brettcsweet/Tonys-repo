@@ -94,7 +94,7 @@ def sizes(n):
     if n <= 10:
         return 14, 12, True
     if n <= 20:
-        return 11, 10, True
+        return 11, (10 if n <= 14 else 9), True
     if n <= 32:
         return 9, 8, False
     return 7, 7, False
